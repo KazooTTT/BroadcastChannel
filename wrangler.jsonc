@@ -8,6 +8,22 @@
     "nodejs_compat"
   ],
   "keep_vars": true,
+  "vars": {
+    "CHANNEL": "kazootttmemos",
+    "COMMENTS": "true",
+    "GITHUB": "kazoottt",
+    "LOCALE": "zh",
+    "RSS_BEAUTIFY": "true",
+    "TELEGRAM": "kazootttmemos",
+    "TIMEZONE": "Asia/Shanghai",
+    "TWITTER": "kazoottt"
+  },
+  "kv_namespaces": [
+    {
+      "binding": "SESSION",
+      "id": "0a52efed483e4514b3785cfc9b1d7b68"
+    }
+  ],
   "cache": {
     "enabled": true
   },
