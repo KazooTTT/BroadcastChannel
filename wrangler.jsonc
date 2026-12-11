@@ -12,6 +12,7 @@
     "CHANNEL": "kazootttmemos",
     "COMMENTS": "true",
     "GITHUB": "kazoottt",
+    "HEADER_INJECT": "<link rel=\"stylesheet\" href=\"/themes/aria.css\">",
     "LOCALE": "zh",
     "RSS_BEAUTIFY": "true",
     "TELEGRAM": "kazootttmemos",
